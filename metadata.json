@@ -1,0 +1,8 @@
+{
+  "name": "433-scores ",
+  "description": "استوديو احترافي لإعادة تصميم بوسترات المباريات اليومية وتصفيات كأس أمم أفريقيا بهويات بصرية حديثة وتصدير عالي الدقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
